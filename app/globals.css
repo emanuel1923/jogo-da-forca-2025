@@ -1,0 +1,44 @@
+/* Estilos Globais e Tema Escuro */
+body {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Estilos dos Botões do Teclado */
+.btn {
+  width: 100%;
+  border: 3px solid #555;
+  background: none;
+  aspect-ratio: 1 / 1;
+  font-size: 2rem;
+  text-transform: uppercase;
+  padding: .5rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #f0f0f0;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: #333;
+}
+
+/* Botão de letra correta */
+.btn.active {
+  background-color: #007acc;
+  color: #fff;
+  border-color: #007acc;
+}
+
+/* Botão de letra errada */
+.btn.inactive {
+  opacity: .3;
+  cursor: not-allowed;
+}
